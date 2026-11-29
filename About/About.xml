@@ -1,29 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>EndlessGrowth</name>
-  <author>Slime-Senpai</author>
-  <packageId>SlimeSenpai.EndlessGrowth</packageId>
-  <url>https://github.com/Slime-Senpai/EndlessGrowth</url>
+  <name>EndlessGrowth - Flattened XP Curve</name>
+  <author>Slime-Senpai, berserker465</author>
+  <packageId>berserker465.EndlessGrowth.FlattenedXPCurve</packageId>
+  <url>https://github.com/berserker465/EndlessGrowth-FlattenedXPCurve</url>
   <modIconPath IgnoreIfNoMatchingField="True">EndlessGrowth/Logo</modIconPath>
   <supportedVersions>
-    <li>1.4</li>
-    <li>1.5</li>
     <li>1.6</li>
-    <li>1.7</li>
   </supportedVersions>
-  <description>This mod removes the skill cap of 20, making it possible to scale way higher.
-Although there is no theoretical limit, my lazyness made me make everything scale up to 100.
-Level 100 requires 650K XP to reach from level 99 so it should be fine to assume no one will ever reach it.
-  </description>
+  <description>An independent fork of EndlessGrowth featuring a configurable maximum XP requirement per skill level.
+
+By default, the original experience curve is preserved up to level 30, after which each additional level requires 60,000 XP.
+
+Original mod by Slime-Senpai.
+Distributed under the MIT License.</description>
   <loadAfter>
     <li>brrainz.harmony</li>
-	</loadAfter>
+  </loadAfter>
+  <incompatibleWith>
+    <li>SlimeSenpai.EndlessGrowth</li>
+  </incompatibleWith>
   <modDependencies>
-	<li>
-    <packageId>brrainz.harmony</packageId>
-    <displayName>Harmony</displayName>
-    <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
-    <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
-	</li>
-	</modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
 </ModMetaData>

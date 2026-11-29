@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <EndlessGrowth_pleaseRestart>Перезапустите игру, чтобы применить изменения!</EndlessGrowth_pleaseRestart>
+  <EndlessGrowthModSettingsCategoryLabel>Endless Growth</EndlessGrowthModSettingsCategoryLabel>
+  <EndlessGrowth_maxLevelExplanation>Устанавливает максимальный уровень навыка. Значение -1 снимает ограничение.</EndlessGrowth_maxLevelExplanation>
+  <EndlessGrowth_maxXpPerLevelExplanation>Максимальное количество опыта, необходимое для повышения уровня навыка (по умолчанию: 60000).</EndlessGrowth_maxXpPerLevelExplanation>
+  <EndlessGrowth_unlimitedPriceExplanation>Включите эту опцию, чтобы цена продажи могла превышать цену покупки (и постарайтесь не злоупотреблять этим).</EndlessGrowth_unlimitedPriceExplanation>
+  <EndlessGrowth_gapForMaxBillExplanation>Разница между наивысшим уровнем навыка среди ваших персонажей и максимально допустимым уровнем навыка в производственных заданиях. После изменения этого параметра, вероятно, потребуется заново установить верхнюю границу уровня навыка в существующих заданиях.</EndlessGrowth_gapForMaxBillExplanation>
+  <EndlessGrowth_craftNotificationsEnabledExplanation>Включены ли уведомления о создании предметов шедеврального или легендарного качества?</EndlessGrowth_craftNotificationsEnabledExplanation>
+
+
+</LanguageData>

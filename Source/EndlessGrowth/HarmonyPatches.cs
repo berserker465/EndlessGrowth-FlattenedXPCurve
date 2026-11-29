@@ -1,4 +1,4 @@
-﻿using HarmonyLib;
+using HarmonyLib;
 using RimWorld;
 using Verse;
 using System.Collections.Generic;
@@ -99,6 +99,13 @@ namespace SlimeSenpai.EndlessGrowth
                 true
             }
         };
+
+        // Preserve the original curve until it reaches the configured XP ceiling.
+        public static void Postfix(ref float __result)
+        {
+            int ceiling = Math.Max(1, EndlessGrowthMod.settings.maxXpPerLevel);
+            __result = Math.Min(__result, (float)ceiling);
+        }
 
         public static IEnumerable<CodeInstruction> Transpiler(IEnumerable<CodeInstruction> instructions)
         {

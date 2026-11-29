@@ -1,4 +1,4 @@
-﻿using Verse;
+using Verse;
 using HarmonyLib;
 using System;
 using UnityEngine;
@@ -52,6 +52,10 @@ namespace SlimeSenpai.EndlessGrowth
 
             listingStandard.TextFieldNumericLabeled("EndlessGrowth_maxLevelExplanation".Translate() + " ", ref settings.maxLevel, ref settings.maxLevelString, -1);
             
+            listingStandard.Gap(24);
+
+            listingStandard.TextFieldNumericLabeled("EndlessGrowth_maxXpPerLevelExplanation".Translate() + " ", ref settings.maxXpPerLevel, ref settings.maxXpPerLevelString, 1);
+
             listingStandard.Gap(24);
 
             listingStandard.CheckboxLabeled("EndlessGrowth_unlimitedPriceExplanation".Translate() + " ", ref settings.unlimitedPrice);

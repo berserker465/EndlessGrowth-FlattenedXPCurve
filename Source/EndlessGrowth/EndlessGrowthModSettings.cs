@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -13,6 +13,12 @@ namespace SlimeSenpai.EndlessGrowth
 
         public string maxLevelString;
 
+        public const int DefaultMaxXpPerLevel = 60000;
+
+        public int maxXpPerLevel = DefaultMaxXpPerLevel;
+
+        public string maxXpPerLevelString;
+
         public bool unlimitedPrice = false;
 
         public int gapForMaxBill = 20;
@@ -24,6 +30,7 @@ namespace SlimeSenpai.EndlessGrowth
         public override void ExposeData()
         {
             Scribe_Values.Look(ref maxLevel, "maxLevel");
+            Scribe_Values.Look(ref maxXpPerLevel, "maxXpPerLevel", DefaultMaxXpPerLevel);
             Scribe_Values.Look(ref unlimitedPrice, "unlimitedPrice");
             Scribe_Values.Look(ref gapForMaxBill, "gapForMaxBill");
             Scribe_Values.Look(ref craftNotificationsEnabled, "craftNotificationsEnabled");

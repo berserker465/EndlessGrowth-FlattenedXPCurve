@@ -15,7 +15,7 @@ The objective is to allow virtually unlimited character progression through earn
 
 ## Development status
 
-Currently under development. The initial release will target RimWorld 1.6, with RimWorld 1.7 compatibility planned.
+Tested working for version 1.6
 
 ## Credits
 

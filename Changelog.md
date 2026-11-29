@@ -1,26 +1,31 @@
-# 1.7.2.0
+# Changelog
 
-## Features
+## 1.0.0 — 29/11/2026
 
--  Updated for Rimworld 1.7 (.NET 10 / Harmony 3)
+### Features
 
-# 1.6.2.0
+- Initial release of EndlessGrowth – Flattened XP Curve.
+- Added a configurable maximum XP requirement per skill level.
+- Set the default XP ceiling to 60,000 XP.
+- Preserved the original experience curve until the configured ceiling is reached.
+- Removed escalating XP requirements beyond the configured ceiling.
+- Added persistent storage for the new configuration setting.
+- Preserved compatibility with existing character skill progression.
 
-## Features
+### Compatibility
 
--  Updated for Rimworld 1.6
+- Compiled and tested with RimWorld 1.6.4871.
+- Confirmed that the XP ceiling applies to existing saved games.
+- Declared incompatibility with the original EndlessGrowth mod to prevent simultaneous activation.
+- Removed unmodified assemblies for unsupported game versions.
 
-# 1.5.2.0
+### General changes
 
-## Features
+- Assigned a unique mod package ID.
+- Updated mod metadata and documentation.
+- Introduced new preview artwork.
+- Published the independent fork on Steam Workshop.
 
--  Updated for Rimworld 1.5
--  Added settings to the mod
--  You can now decide what the max level is (setting)
--  You can now remove notifications for crafts (masterwork/legendary spam)
--  You can now select the size of the buffer for genes (in case you need more than +20 for bills)
+## Original development history
 
-## Bugfixes
-
--  Fixed problems with Vanilla Traits Expanded
--  Locally fixed the issues of prices going to the lowest instead of needing another mod (New setting)
+For changes predating this fork, refer to the [original EndlessGrowth changelog](https://github.com/Slime-Senpai/EndlessGrowth/blob/main/Changelog.md).
